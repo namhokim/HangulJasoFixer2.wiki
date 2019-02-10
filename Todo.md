@@ -18,9 +18,11 @@
  - Environment.GetFolderPath 이용하여 파일 검색하기 : Completed
  - 도중에 중지 가능하게 만들기 : Completed
  - 아이콘 설정- 돋보기
- - 풀어져 있는 파일명만 리스트 뷰에 추가하기(5번)
+ - 풀어져 있는 파일명만 리스트 뷰에 추가하기(6번)
  - Progress 표현하기: TBD
  - avi 애니메이션 뿌리기: TBD
-## 5. String Determine
+## 5. FormInfo
+ - Blog 위치 링크
+## 6. String Determine
  - 풀어져 있는 여부 확인
  - 합쳐진 이름으로 바꾸는 함수
